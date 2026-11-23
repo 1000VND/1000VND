@@ -24,8 +24,8 @@
 
 ---
 
-⏳ Year progress { ██████████████████████████▁▁▁▁ } 87.46 %
+⏳ Year progress { ██████████████████████████▁▁▁▁ } 89.40 %
 
-⏰ Updated on 12:53:42, 16/11/2026
+⏰ Updated on 14:00:37, 23/11/2026
 
 ![Progress Bar CI](https://github.com/liununu/liununu/workflows/Progress%20Bar%20CI/badge.svg)
